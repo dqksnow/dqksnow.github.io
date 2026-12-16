@@ -32,7 +32,7 @@
           <div>
             <h1>Qingkai Dong</h1>
             <p class="hero-lead">
-              I am a PhD student in <a href="https://statistics.uconn.edu/">Statistics</a> at the University of Connecticut, advised by <a href="https://ossifragus.github.io/">HaiYing Wang</a> and <a href="https://statcomp.org/">Jun Yan</a>. My work centers on massive-data subsampling, model averaging, and survival analysis, with a steady interest in building practical statistical software. <strong class="job-market">I expect to graduate in 2027 and am currently on the job market!</strong>
+              I am a PhD student in <a href="https://statistics.uconn.edu/">Statistics</a> at the University of Connecticut, advised by <a href="https://ossifragus.github.io/">HaiYing Wang</a> and <a href="https://statcomp.org/">Jun Yan</a>. My work centers on big-data subsampling, imbalanced data, model averaging, clinical trial designs, and survival analysis. <strong class="job-market">I expect to graduate in 2027 and am currently on the job market!</strong>
             </p>
             <div class="hero-actions">
               <a class="text-link" href="./assets/pdfs/resume-academic.pdf">Academic CV</a>
@@ -50,34 +50,6 @@
         </div>
       </section>
 
-      <section class="section" id="interests">
-        <div class="site-shell section-grid">
-          <div>
-            <h2 class="section-title">Research Interests</h2>
-          </div>
-          <div class="research-list">
-            <article>
-              <h3 class="item-title">Subsampling methods for scalable statistical modeling</h3>
-              <p>
-                I study subsampling methods that preserve statistical efficiency while reducing computational cost. I develop and implement these methods for generalized linear models and survival models, including settings with rare binary outcomes or features.
-              </p>
-            </article>
-            <article>
-              <h3 class="item-title">Survival analysis and model averaging</h3>
-              <p>
-                My background includes accelerated failure time models, additive hazards models, and frequentist model averaging methods for censored outcomes.
-              </p>
-            </article>
-            <article>
-              <h3 class="item-title">Clinical trial design with time-to-event outcomes</h3>
-              <p>
-                I study clinical trial designs with time-to-event outcomes and develop and implement novel statistical methods for these designs.
-              </p>
-            </article>
-          </div>
-        </div>
-      </section>
-
       <section class="section" id="projects">
         <div class="site-shell section-grid">
           <div>
@@ -87,13 +59,33 @@
             <article>
               <span class="kicker">Statistical Methodology</span>
               <h3 class="item-title">Rare-feature-adaptive subsampling for big data regression</h3>
-              <p class="item-meta">Aug 2023 - Present • University of Connecticut</p>
+              <p class="item-meta">University of Connecticut</p>
               <p>
-                I am developing a first-authored methodology paper for regression settings with rare binary covariates, including theory clarifying why estimation becomes unstable and a balanced subsampling framework that improves rare-feature representation.
+                I am developing a methodology paper for regression settings with
+                rare binary covariates. We showed how the convergence rates of
+                rare-feature coefficient estimators depend on feature prevalence
+                and the inclusion probabilities assigned to rare observations.
+                Under suitable conditions, subsample estimators of rare-feature
+                coefficients can attain the full-data convergence rate.
+              </p>
+              <p>
+                These results motivate three subsampling designs and a sample-
+                aggregation method. The designs include rare-census sampling,
+                balanced sampling, and rarity-adaptive L-optimal sampling. For
+                two-stage sampling, I developed a union-sample estimator that
+                reuses the pilot sample while accounting for overlap with the
+                second-stage sample, and established its asymptotic normality.
+              </p>
+              <p>
+                Applications show that the proposed methods substantially
+                improve estimation stability and efficiency and can accommodate
+                other sampling objectives, such as preserving information about
+                both rare outcomes and rare features in the IRIS Registry. The
+                manuscript is under review.
               </p>
             </article>
             <article>
-              <span class="kicker">Global Biometrics Internship</span>
+              <span class="kicker">Pharmaceutical Internship</span>
               <h3 class="item-title">Reconstructing synthetic patient-level data from published survival evidence</h3>
               <p class="item-meta">Global Biometrics Intern • Jun 2026 - Aug 2026 • Servier Pharmaceuticals</p>
               <p>
@@ -135,7 +127,7 @@
             <article>
               <span class="kicker">Cross-Disciplinary Collaboration</span>
               <h3 class="item-title">Time series explainability and large language model–enabled semantic interpretation</h3>
-              <p class="item-meta">Collaboration • 2025 - Present</p>
+              <p class="item-meta">Collaboration</p>
               <p>
                 I am contributing to a survey project on time series explainability with an emphasis on LLM-enabled semantic explanations, including benchmark curation and related research synthesis; the manuscript is currently under review.
               </p>
@@ -193,7 +185,7 @@
             </article>
             <article class="publication-item">
               <h3 class="item-title"><a href="https://www.preprints.org/manuscript/202608.1605">Where Does Knowledge Live? Representational, Causal, and Editable Localization in Language Models: A Survey</a></h3>
-              <p class="item-meta">Zhuomin Chen, Gabriel Lucchesi, Qingkai Dong, Zhenyu Xu, Xu Zheng, Yong Chen, Mo Sha, Wei Cheng, Jingchao Ni, Dongsheng Luo • Preprint under review at TMLR, 2026</p>
+              <p class="item-meta">Zhuomin Chen, Gabriel Lucchesi, Qingkai Dong, Zhenyu Xu, Xu Zheng, Yong Chen, Mo Sha, Wei Cheng, Jingchao Ni, Dongsheng Luo • Under revision at TMLR, 2026</p>
             </article>
             <article class="publication-item">
               <h3 class="item-title">From Signals to Semantics: A Survey on Time Series Explainability through a Human-Cognitive Lens</h3>
@@ -241,7 +233,7 @@
                 <li><strong>Principal Instructor</strong>, STAT 3255 Introduction to Data Science, University of Connecticut, Spring 2027.</li>
                 <li><strong>Teaching Assistant</strong>, STAT 1100Q Elementary Concepts of Statistics, University of Connecticut, Sep 2026 - Dec 2026.</li>
                 <li><strong>Teaching Assistant</strong>, STAT 3445 Introduction to Mathematical Statistics II, University of Connecticut, Sep 2026 - Dec 2026.</li>
-                <li><strong>Principal Instructor</strong>, STAT 3675Q Statistical Computing, University of Connecticut, Jan 2026 - May 2026. Independently taught three 50-minute sections serving approximately 20 students; designed slides and R-based homework assignments, coordinated presentations, and graded midterm and final examinations.</li>
+                <li><strong>Principal Instructor</strong>, STAT 3675Q Statistical Computing, University of Connecticut, Jan 2026 - May 2026.</li>
                 <li>Teaching Assistant, Probability Theory, Zhongnan University of Economics and Law, Sep 2020 - Jan 2021.</li>
               </ul>
             </article>
@@ -260,11 +252,11 @@
               <ul class="compact-list">
                 <li>New England Rare Disease Statistics Workshop (NERDS), Boston, MA, <strong>poster presentation</strong>, Oct 2026.</li>
                 <li>SILVER Online Lab Meeting, Department of Epidemiology &amp; Public Health, University of Maryland School of Medicine, <strong>invited talk</strong>, Oct 2026.</li>
-                <li>Joint Statistical Meetings (JSM), <strong>invited talk</strong>, 2026.</li>
-                <li>New England Statistics Symposium (NESS), <strong>invited talk</strong>, 2026.</li>
-                <li>ICSA Applied Statistics Symposium, <strong>invited talk</strong>, 2026.</li>
-                <li>New England Statistics Symposium (NESS), <strong>poster presentation</strong>, 2026.</li>
-                <li>The Design and Analysis of Experiments (DAE), <strong>poster presentation</strong>, 2026.</li>
+                <li>Joint Statistical Meetings (JSM), <strong>invited talk</strong>, Aug 2026.</li>
+                <li>ICSA Applied Statistics Symposium, <strong>invited talk</strong>, Jun 2026.</li>
+                <li>New England Statistics Symposium (NESS), <strong>invited talk</strong>, May 2026.</li>
+                <li>New England Statistics Symposium (NESS), <strong>poster presentation</strong>, May 2026.</li>
+                <li>The Design and Analysis of Experiments (DAE), <strong>poster presentation</strong>, May 2026.</li>
                 <li>New England Rare Disease Statistics Workshop (NERDS), Boston, MA, <strong>poster presentation</strong>, Oct 2025.</li>
                 <li>Dahshu Data Science Symposium, Storrs, CT, <strong>poster presentation</strong>, Oct 2025.</li>
               </ul>
@@ -274,6 +266,7 @@
               <ul class="compact-list">
                 <li><strong>UConn HPC Tutorial</strong> for Statistics PhD students, Dec 2026.</li>
                 <li><strong>Reviewer</strong> for the AAAI 2027 Workshop AI4TS.</li>
+                <li><strong>Reviewer</strong> for Computational Statistics.</li>
                 <li><strong>Reviewer</strong> for Computational Statistics and Data Analysis.</li>
                 <li><strong>Reviewer</strong> for Journal of Computational Science.</li>
                 <li><strong>Reviewer</strong> for Statistical Papers.</li>
@@ -284,11 +277,11 @@
             <article id="awards">
               <h3 class="item-title">Awards</h3>
               <ul class="compact-list">
-                <li><strong>MacFarlane Fellowship Award</strong>, Jan 2027.</li>
+                <li><strong>MacFarlane Fellowship Award</strong>, University of Connecticut, Jan 2027.</li>
                 <li><strong>Student Poster Award</strong>, New England Rare Disease Statistics Workshop (NERDS), Oct 2026.</li>
                 <li><strong>UConn Graduate School Conference Participation Award</strong>, Jul 2026.</li>
-                <li><strong>New England Statistics Symposium (NESS) Poster Award</strong>, 2026.</li>
-                <li><strong>ICSA Applied Statistics Symposium Student Paper Award</strong>, 2026.</li>
+                <li><strong>ICSA Applied Statistics Symposium Student Paper Award</strong>, Jun 2026.</li>
+                <li><strong>New England Statistics Symposium (NESS) Poster Award</strong>, May 2026.</li>
                 <li><strong>Predoc Fellowship</strong>, University of Connecticut, Jan 2025.</li>
                 <li><strong>First-class Scholarship</strong>, Zhongnan University of Economics and Law, 2020 and 2022.</li>
               </ul>
